@@ -1,0 +1,13 @@
+{
+"name": "FitQuest — Твой фитнес-путь",
+"short_name": "FitQuest",
+"description": "Фитнес-приложение с тренировками, уровнями и достижениями",
+"start_url": "./index.html",
+"scope": "./",
+"display": "standalone",
+"orientation": "portrait",
+"background_color": "#0e120f",
+"theme_color": "#0e120f",
+"lang": "ru",
+"icons": []
+}
